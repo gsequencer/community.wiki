@@ -7,6 +7,7 @@ Want to participate with media, howtos or screencasts? Please, share your GSeque
 Did you know to original contributor is running websites on topic programming and gsequencer:
 
 [http://gsequencer.org/]( http://gsequencer.org/)
+
 [http://krähemann.com/](http://xn--krhemann-1za.com/)
 
 There is a youtube channel, too:
